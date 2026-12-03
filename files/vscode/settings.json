@@ -26,7 +26,7 @@
 	"redhat.telemetry.enabled": false,
 	"terminal.integrated.fontSize": 14,
 	"update.showReleaseNotes": false,
+	"window.autoDetectColorScheme": true,
 	"window.commandCenter": true,
-	"workbench.preferredLightColorTheme": "Quiet Light",
-	"window.autoDetectColorScheme": true
+	"workbench.preferredLightColorTheme": "Quiet Light"
 }
