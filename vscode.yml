@@ -1,6 +1,6 @@
 - name: install vscode extensions
   vscode_extension:
-    code_path: "/Applications/Cursor.app/Contents/Resources/app/bin/code"
+    code_path: grok-build
     name: "{{ item }}"
   loop:
     - anthropic.claude-code

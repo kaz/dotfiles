@@ -1,6 +1,7 @@
 {
 	"[go]": { "editor.defaultFormatter": "golang.go" },
 	"[proto]": { "editor.defaultFormatter": "bufbuild.vscode-buf" },
+	"claudeCode.newLook": true,
 	"claudeCode.preferredLocation": "panel",
 	"docker.extension.enableComposeLanguageServer": false,
 	"editor.codeActionsOnSave": { "source.organizeImports": "explicit" },
@@ -28,5 +29,5 @@
 	"update.showReleaseNotes": false,
 	"window.autoDetectColorScheme": true,
 	"window.commandCenter": true,
-	"workbench.preferredLightColorTheme": "Quiet Light"
+	"workbench.preferredLightColorTheme": "Quiet Light",
 }
