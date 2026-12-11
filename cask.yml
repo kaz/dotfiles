@@ -4,6 +4,7 @@
     name:
       - 1password
       - android-studio
+      - antigravity-ide
       - chatgpt
       - claude
       - docker-desktop
@@ -12,7 +13,6 @@
       - ghostty
       - google-chrome
       - grok-bot
-      - grok-build-app
       - microsoft-office
       - postico
       - zoom

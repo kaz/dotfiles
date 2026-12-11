@@ -10,7 +10,7 @@
     - .config/ghostty
     - .config/aquaproj-aqua
     - Library/Application Support/usql
-    - Library/Application Support/Cursor/User
+    - Library/Application Support/Antigravity IDE/User
 
 - name: link files
   file:
@@ -43,6 +43,6 @@
     - src: usql.yaml
       dest: Library/Application Support/usql/config.yaml
     - src: vscode/settings.json
-      dest: Library/Application Support/Cursor/User/settings.json
+      dest: Library/Application Support/Antigravity IDE/User/settings.json
     - src: vscode/keybindings.json
-      dest: Library/Application Support/Cursor/User/keybindings.json
+      dest: Library/Application Support/Antigravity IDE/User/keybindings.json

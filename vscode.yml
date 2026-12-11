@@ -1,6 +1,6 @@
 - name: install vscode extensions
   vscode_extension:
-    code_path: grok-build
+    code_path: antigravity-ide
     name: "{{ item }}"
   loop:
     - anthropic.claude-code
